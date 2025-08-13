@@ -1,1 +1,2 @@
 - feat: new feature
+- refactor: improve performance
